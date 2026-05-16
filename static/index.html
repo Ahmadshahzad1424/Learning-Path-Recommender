@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internee.pk | AI Learning Path</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">LEARN<span>.AI</span></div>
+        <nav>
+            <div class="nav-item active">Dashboard</div>
+            <div class="nav-item">Course Catalog</div>
+            <div class="nav-item">Skill Assessment</div>
+        </nav>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <h1>Personalized Learning Path</h1>
+            <p>AI-driven course recommendations based on your profile.</p>
+        </header>
+
+        <section class="selection-grid">
+            <div class="card">
+                <h2>Select Completed Courses</h2>
+                <div class="course-selector" id="course-list">
+                    <!-- Dynamic Checklist -->
+                    <label class="checkbox-container">Advanced Python for AI
+                        <input type="checkbox" value="Advanced Python for AI">
+                        <span class="checkmark"></span>
+                    </label>
+                    <label class="checkbox-container">Git & GitHub Professional
+                        <input type="checkbox" value="Git & GitHub Professional">
+                        <span class="checkmark"></span>
+                    </label>
+                    <label class="checkbox-container">SQL for Data Science
+                        <input type="checkbox" value="SQL for Data Science">
+                        <span class="checkmark"></span>
+                    </label>
+                    <label class="checkbox-container">UI/UX Case Studies
+                        <input type="checkbox" value="UI/UX Case Studies">
+                        <span class="checkmark"></span>
+                    </label>
+                </div>
+                <button id="get-recs-btn">Generate Recommendations</button>
+            </div>
+
+            <div class="card recommendations" id="recs-card" style="display: none;">
+                <h2>AI Recommended Modules</h2>
+                <div id="recs-list" class="recs-list">
+                    <!-- Recommendations show up here -->
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
